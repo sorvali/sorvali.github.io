@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    header {
+      padding: 2rem;
+      text-align: center;
+      background: #020617;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: #020617;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #020617;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ville Sorvali</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi! Im a coder. I make stuff.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <!-- PROJECT CARD START -->
+      <div class="card">
+        <h3>Arduino Smart Sensor</h3>
+        <p>A microcontroller project using Arduino to data and display it or cause stuff to happen.</p>
+        <p><strong>Tech:</strong> Arduino, C++, Sensors</p>
+        <a href="https://iukky-my.sharepoint.com/:p:/r/personal/ville_sorvali_student_careeria_fi/Documents/Arduino%20UNO.pptx?d=w60cb381d6a314ec79962bcc5664d4fd8&csf=1&web=1&e=Mta4ot" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: ville.sorvali@mailbox.org</p>
+    <p>GitHub: github.com/sorvali</p>
+  </section>
+
+  <footer>
+    <p>© Ville Sorvali</p>
+  </footer>
+</body>
+</html>
